@@ -1,0 +1,10 @@
+data/
+dist/
+build/
+*.spec
+.venv/
+.venv-build/
+__pycache__/
+.pytest_cache/
+assets/radar.ico
+assets/radar.png
